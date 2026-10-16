@@ -42,6 +42,5 @@ horizontal sin destruirla**. Esas hay que tomarlas verticales desde el inicio.
 - `alquiler-tres-apartamentos/` — Tres apartamentos en alquiler, oct-2026:
   Condominio Aviva (Santa Ana, ₡650.000), Bosques del Café (Guachipelín, ₡700.000)
   y Río Oro (Santa Ana, ₡700.000).
-- `alquiler-nunciatura/` — Apartamento en U, Nunciatura. Alquiler $1.950/mes.
-  88 m² habitables (113 m² totales), 2 hab, 2 baños, 2 parqueos y bodega.
-  Línea blanca, AC y muebles empotrados.
+- `alquiler-nunciatura/` — Tres apartamentos en alquiler en Nunciatura, oct-2026:
+  Parkwood ($3.500), Hyde Park ($3.500) y U Nunciatura ($1.950).
